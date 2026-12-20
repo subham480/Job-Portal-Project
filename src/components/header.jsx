@@ -7,11 +7,13 @@ import {
   SignUpButton,
   useClerk,
   UserButton,
+  useUser,
 } from "@clerk/react";
 import { BriefcaseBusiness, Heart, PenBox, User } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const Header = () => {
+  const { user } = useUser();
   const { openSignIn } = useClerk();
   const [search, setSearch] = useSearchParams();
 
@@ -34,19 +36,18 @@ const Header = () => {
 
         <div className="flex  gap-8">
           <Show when="signed-out">
-            <SignInButton
-              mode="modal"
-              signUpFallbackRedirectUrl="/onboarding"
-            />
-            <SignUpButton mode="modal" signInForceRedirectUrl="/onboarding" />
+            <SignInButton mode="modal" forceRedirectUrl="/onboarding" />
+            <SignUpButton mode="modal" />
           </Show>
           <Show when="signed-in" className="justify-center items-center">
-            <Link to="/post-job">
-              <Button variant="destructive" className="rounded-full">
-                <PenBox size={20} className="mr-2" />
-                Post a Job
-              </Button>
-            </Link>
+            {user?.unsafeMetadata?.role === "recruiter" && (
+              <Link to="/post-job">
+                <Button variant="destructive" className="rounded-full">
+                  <PenBox size={20} className="mr-2" />
+                  Post a Job
+                </Button>
+              </Link>
+            )}
             <UserButton
               appearance={{
                 elements: {

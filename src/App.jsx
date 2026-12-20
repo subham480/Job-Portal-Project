@@ -4,7 +4,7 @@ import { Button } from "./components/ui/button";
 
 import "./App.css";
 import LandingPage from "./pages/landing";
-import Onboarding from "./pages/Onboarding";
+import Onboarding from "./pages/onboarding";
 import JobListing from "./pages/job-listing";
 import JobPage from "./pages/job";
 import MyJobs from "./pages/my-jobs";
