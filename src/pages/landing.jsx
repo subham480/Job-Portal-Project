@@ -18,7 +18,6 @@ import {
 } from "@/components/ui/accordion";
 
 const LandingPage = () => {
-  console.log(companies);
   return (
     <main className="flex flex-col gap-10 sm:gap-20 sm:py-20">
       <section className="text-center">
