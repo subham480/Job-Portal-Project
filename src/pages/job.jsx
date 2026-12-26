@@ -84,7 +84,7 @@ const JobPage = () => {
       {job?.recruiter_id === user?.id && (
         <Select onValueChange={handleStatusChange}>
           <SelectTrigger
-            className={`w-full ${job?.isOpen ? "bg-green-950" : "bg-red-950"}`}
+            className={`w-full ${job?.isOpen ? "bg-green-400" : "bg-red-400"}`}
           >
             <SelectValue
               placeholder={
@@ -107,7 +107,7 @@ const JobPage = () => {
       </h2>
       <MDEditor.Markdown
         source={job?.requirements}
-        className="bg-transparent sm:text-lg" // add global ul styles - tutorial
+        className="bg-transparent sm:text-lg"
       />
       {job?.recruiter_id !== user?.id && (
         <ApplyJobDrawer

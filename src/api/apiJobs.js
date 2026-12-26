@@ -106,6 +106,7 @@ export async function getSingleJob(supabase, { job_id }) {
   return data;
 }
 
+// - job isOpen toggle - (recruiter_id = auth.uid())
 export async function updateHiringStatus(supabase, { job_id }, isOpen) {
   const { data, error } = await supabase
     .from("jobs")
@@ -116,6 +117,21 @@ export async function updateHiringStatus(supabase, { job_id }, isOpen) {
   if (error) {
     console.error("Error Updating Hiring Status:", error);
     return null;
+  }
+
+  return data;
+}
+
+// - post job
+export async function addNewJob(supabase, _, jobData) {
+  const { data, error } = await supabase
+    .from("jobs")
+    .insert([jobData])
+    .select();
+
+  if (error) {
+    console.error(error);
+    throw new Error("Error Creating Job");
   }
 
   return data;

@@ -157,3 +157,7 @@
   padding-left: 25px;
   color: white;
 }
+
+.wmde-markdown.wmde-markdown-color {
+  background-color: transparent;
+}

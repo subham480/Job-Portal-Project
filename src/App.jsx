@@ -57,7 +57,7 @@ const router = createBrowserRouter([
       {
         path: "/post-job",
         element: (
-          <ProtectedRoute>
+          <ProtectedRoute requiredRole="recruiter">
             <PostJob />
           </ProtectedRoute>
         ),
