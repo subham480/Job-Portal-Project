@@ -3,6 +3,7 @@ import { Heart, MapPinIcon, Trash2Icon } from "lucide-react";
 import { Button } from "./ui/button";
 import {
   Card,
+  CardAction,
   CardContent,
   CardFooter,
   CardHeader,
@@ -57,9 +58,9 @@ const JobCard = ({
       {loadingDeleteJob && (
         <BarLoader className="mt-4" width={"100%"} color="#36d7b7" />
       )}
-      <CardHeader className="flex">
-        <CardTitle className="flex justify-between font-bold">
-          {job.title}
+      <CardHeader className="flex justify-between">
+        <CardTitle className="font-bold">{job.title}</CardTitle>
+        <CardAction>
           {isMyJob && (
             <Trash2Icon
               fill="red"
@@ -68,7 +69,7 @@ const JobCard = ({
               onClick={handleDeleteJob}
             />
           )}
-        </CardTitle>
+        </CardAction>
       </CardHeader>
       <CardContent className="flex flex-col gap-4 flex-1">
         <div className="flex justify-between">

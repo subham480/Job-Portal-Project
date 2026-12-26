@@ -1,26 +1,42 @@
 [
   {
-    "question": "What is Hirrd?",
-    "answer": "Hirrd is a Job Portal Application allows companies to post job listings and users to search and apply for jobs. It provides features for both job seekers and employers, with user-friendly interfaces and secure authentication."
+    "question": "What is Rolewise?",
+    "answer": "Rolewise is a job portal application that connects companies with talent. It allows employers to post job listings and manage applications, while giving job seekers a simple, secure platform to discover, save, and apply for jobs."
   },
   {
-    "question": "How do I post a job?",
-    "answer": "As an employer, you can post a job by navigating to the 'Post Job' section after logging in. Fill in the job details and submit the form to create a new job listing."
+    "question": "Who is Rolewise built for?",
+    "answer": "Rolewise serves two main groups: job seekers looking to search, apply for, and track new opportunities, and employers looking to post openings, manage applications, and find the best candidates."
+  },
+  {
+    "question": "What kinds of companies hire through Rolewise?",
+    "answer": "Rolewise features job listings from a wide range of leading organizations—including major tech companies like Amazon, Atlassian, Google, IBM, Meta, Microsoft, Netflix, and Uber—alongside growing businesses."
   },
   {
     "question": "How can I search for jobs?",
-    "answer": "Job seekers can search for jobs by keywords, location, category, and other filters using the search bar on the homepage or the dedicated job search page."
+    "answer": "Click 'Find Jobs' on the homepage to browse thousands of open listings. You can filter results by keywords, location, category, and other criteria to quickly find roles that match your skills."
   },
   {
     "question": "How do I apply for a job?",
-    "answer": "To apply for a job, click on the job listing and follow the application instructions provided. You may need to upload your resume and provide additional information."
+    "answer": "Open any job listing that interests you and follow the application instructions. You can typically submit your details, upload your resume, and complete the application directly through the platform."
   },
   {
     "question": "Can I save jobs to apply later?",
-    "answer": "Yes, you can save job listings by clicking the 'Save Job' button on the job listing. Saved jobs can be accessed from your profile under the 'Saved Jobs' section."
+    "answer": "Yes. Simply click the 'Save Job' button on any listing to bookmark it. You can view and apply to all your bookmarked roles anytime from the 'Saved Jobs' section in your profile."
   },
   {
     "question": "How do I track my job applications?",
-    "answer": "Job seekers can track the status of their applications from the 'Applications' section in their profile. This section provides updates on the progress of each application."
+    "answer": "Once logged in, go to the 'Applications' section in your profile to monitor the real-time status and progress of every role you have applied for."
+  },
+  {
+    "question": "How do I post a job as an employer?",
+    "answer": "Log in with your employer account and navigate to the 'Post Job' section. Fill out the required role details, requirements, and company information, then submit the form to publish your listing."
+  },
+  {
+    "question": "How can employers manage incoming applications?",
+    "answer": "Employers can review candidate profiles, resumes, and application statuses directly from their employer dashboard, making it easy to shortlist and connect with the best candidates."
+  },
+  {
+    "question": "Is my account and data secure on Rolewise?",
+    "answer": "Yes. Rolewise uses secure authentication to protect both job seeker and employer accounts, ensuring your personal details, resumes, and hiring data remain safe."
   }
 ]

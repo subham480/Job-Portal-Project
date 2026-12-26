@@ -31,7 +31,7 @@ const Header = () => {
     <>
       <nav className="flex items-center justify-between py-4">
         <Link to="/" aria-label="Job portal home">
-          <img src="/logo.png" alt="Job Portal" className="h-20" />
+          <img src="/logo.png" alt="Job Portal" className="h-14" />
         </Link>
 
         <div className="flex  gap-8">

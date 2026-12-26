@@ -47,8 +47,7 @@ export async function updateApplicationStatus(supabase, { job_id }, status) {
   return data;
 }
 
-export async function getApplications(token, { user_id }) {
-  const supabase = await supabaseClient(token);
+export async function getApplications(supabase, { user_id }) {
   const { data, error } = await supabase
     .from("applications")
     .select("*, job:jobs(title, company:companies(name))")
