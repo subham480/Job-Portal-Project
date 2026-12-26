@@ -16,8 +16,11 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { useUser } from "@clerk/react";
 
 const LandingPage = () => {
+  const { isLoaded, user } = useUser();
+  const isRecruiter = isLoaded && user?.unsafeMetadata?.role === "recruiter";
   return (
     <main className="flex flex-col gap-10 sm:gap-20 sm:py-20">
       <section className="text-center">
@@ -42,11 +45,13 @@ const LandingPage = () => {
             Find Jobs
           </Button>
         </Link>
-        <Link to="/post-job">
-          <Button variant="destructive" size="xl">
-            Post a Job
-          </Button>
-        </Link>
+        {isRecruiter && (
+          <Link to="/post-job">
+            <Button variant="destructive" size="xl">
+              Post a Job
+            </Button>
+          </Link>
+        )}
       </div>
       <Carousel
         opts={{ align: "start", loop: true }}
